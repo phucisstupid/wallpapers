@@ -24,24 +24,24 @@ git fetch origin && git reset --hard origin/main
 
 <table>
 <tr>
-<td><a href="./Alex Grey - Net of Being.jpg"><img src="./Alex Grey - Net of Being.jpg" width="200" /></a></td>
-<td><a href="./GENERAL-boats-on-the-sea.jpg"><img src="./GENERAL-boats-on-the-sea.jpg" width="200" /></a></td>
-<td><a href="./NOUNS-saturn.jpg"><img src="./NOUNS-saturn.jpg" width="200" /></a></td>
-<td><a href="./Old Man of Storr.jpg"><img src="./Old Man of Storr.jpg" width="200" /></a></td>
+<td><a href="./PLACES-ocean.jpg"><img src="./PLACES-ocean.jpg" width="200" /></a></td>
+<td><a href="./anders-jilden-cYrMQA7a3Wc-unsplash.jpg"><img src="./anders-jilden-cYrMQA7a3Wc-unsplash.jpg" width="200" /></a></td>
+<td><a href="./anna-wangler-_GqwoiT7QY8-unsplash.jpg"><img src="./anna-wangler-_GqwoiT7QY8-unsplash.jpg" width="200" /></a></td>
+<td><a href="./color-burst-3.jpg"><img src="./color-burst-3.jpg" width="200" /></a></td>
 </tr><tr>
-<td><a href="./PLACES-seattle.jpg"><img src="./PLACES-seattle.jpg" width="200" /></a></td>
-<td><a href="./Walkhrome.jpg"><img src="./Walkhrome.jpg" width="200" /></a></td>
-<td><a href="./annie-spratt-Nvq1vngu4ZQ-unsplash.jpg"><img src="./annie-spratt-Nvq1vngu4ZQ-unsplash.jpg" width="200" /></a></td>
-<td><a href="./dimitris-kiriakakis-VNpz4_Nleeg-unsplash.jpg"><img src="./dimitris-kiriakakis-VNpz4_Nleeg-unsplash.jpg" width="200" /></a></td>
+<td><a href="./goodall.jpg"><img src="./goodall.jpg" width="200" /></a></td>
+<td><a href="./guillermo-ferla-Oze6U2m1oYU-unsplash.jpg"><img src="./guillermo-ferla-Oze6U2m1oYU-unsplash.jpg" width="200" /></a></td>
+<td><a href="./ivan-ragozin-ICzu-TVSjos-unsplash.jpg"><img src="./ivan-ragozin-ICzu-TVSjos-unsplash.jpg" width="200" /></a></td>
+<td><a href="./jacek-dylag-DcQ8dSqEosA-unsplash.jpg"><img src="./jacek-dylag-DcQ8dSqEosA-unsplash.jpg" width="200" /></a></td>
 </tr><tr>
-<td><a href="./fly-d-art-photographer-7PF3tync7xE-unsplash.jpg"><img src="./fly-d-art-photographer-7PF3tync7xE-unsplash.jpg" width="200" /></a></td>
-<td><a href="./gatis-marcinkevics-a5uptAdUmjE-unsplash.jpg"><img src="./gatis-marcinkevics-a5uptAdUmjE-unsplash.jpg" width="200" /></a></td>
-<td><a href="./hemmingway.jpg"><img src="./hemmingway.jpg" width="200" /></a></td>
-<td><a href="./joris-visser-8konJx6dY4g-unsplash.jpg"><img src="./joris-visser-8konJx6dY4g-unsplash.jpg" width="200" /></a></td>
+<td><a href="./jeremy-bishop-A0wvBW-Hjbs-unsplash.jpg"><img src="./jeremy-bishop-A0wvBW-Hjbs-unsplash.jpg" width="200" /></a></td>
+<td><a href="./johnny-africa-_ZX0S27D3fw-unsplash.jpg"><img src="./johnny-africa-_ZX0S27D3fw-unsplash.jpg" width="200" /></a></td>
+<td><a href="./k-mitch-hodge-oQ9pECond48-unsplash.jpg"><img src="./k-mitch-hodge-oQ9pECond48-unsplash.jpg" width="200" /></a></td>
+<td><a href="./matthew-mazzei-LfGqCrLmhp0-unsplash.jpg"><img src="./matthew-mazzei-LfGqCrLmhp0-unsplash.jpg" width="200" /></a></td>
 </tr><tr>
-<td><a href="./marc-zimmer-yktwU2t1qHA-unsplash.jpg"><img src="./marc-zimmer-yktwU2t1qHA-unsplash.jpg" width="200" /></a></td>
-<td><a href="./mathew-schwartz-rtT0Uk8fkR8-unsplash.jpg"><img src="./mathew-schwartz-rtT0Uk8fkR8-unsplash.jpg" width="200" /></a></td>
-<td><a href="./stravros-messios-blood-moon-in-cyprus.jpg"><img src="./stravros-messios-blood-moon-in-cyprus.jpg" width="200" /></a></td>
-<td><a href="./wolfgang-weiser-TDcIDI9bY8A-unsplash.jpg"><img src="./wolfgang-weiser-TDcIDI9bY8A-unsplash.jpg" width="200" /></a></td>
+<td><a href="./nasa-HWIOLU7_O6w-unsplash.jpg"><img src="./nasa-HWIOLU7_O6w-unsplash.jpg" width="200" /></a></td>
+<td><a href="./niketh-vellanki-QkSN_8XcXwQ-unsplash.jpg"><img src="./niketh-vellanki-QkSN_8XcXwQ-unsplash.jpg" width="200" /></a></td>
+<td><a href="./sterling-lanier-WDBqiHt3tNo-unsplash.jpg"><img src="./sterling-lanier-WDBqiHt3tNo-unsplash.jpg" width="200" /></a></td>
+<td><a href="./thomas-vimare-IZ01rjX0XQA-unsplash.jpg"><img src="./thomas-vimare-IZ01rjX0XQA-unsplash.jpg" width="200" /></a></td>
 </tr><tr>
 </tr></table>
