@@ -24,24 +24,24 @@ git fetch origin && git reset --hard origin/main
 
 <table>
 <tr>
-<td><a href="./acrylic-paint-1.jpg"><img src="./acrylic-paint-1.jpg" width="200" /></a></td>
-<td><a href="./daniela-kalwarowskyj-gCI_kgOC3do-unsplash.jpg"><img src="./daniela-kalwarowskyj-gCI_kgOC3do-unsplash.jpg" width="200" /></a></td>
-<td><a href="./david-clode-5uU8HSpfwkI-unsplash.jpg"><img src="./david-clode-5uU8HSpfwkI-unsplash.jpg" width="200" /></a></td>
+<td><a href="./PLACES-canary-islands.jpg"><img src="./PLACES-canary-islands.jpg" width="200" /></a></td>
+<td><a href="./acrylic-paint-3.jpg"><img src="./acrylic-paint-3.jpg" width="200" /></a></td>
+<td><a href="./ajeet-panesar-DGUGTIie8zA-unsplash.jpg"><img src="./ajeet-panesar-DGUGTIie8zA-unsplash.jpg" width="200" /></a></td>
+<td><a href="./alan-mersom-NzkjR1pw0Lc-unsplash.jpg"><img src="./alan-mersom-NzkjR1pw0Lc-unsplash.jpg" width="200" /></a></td>
+</tr><tr>
 <td><a href="./derek-oyen-3Xd5j9-drDA-unsplash.jpg"><img src="./derek-oyen-3Xd5j9-drDA-unsplash.jpg" width="200" /></a></td>
+<td><a href="./doug-walters-QQ9MzSs-o1I-unsplash.jpg"><img src="./doug-walters-QQ9MzSs-o1I-unsplash.jpg" width="200" /></a></td>
+<td><a href="./erika-m-lAS9QB5iAus-unsplash.jpg"><img src="./erika-m-lAS9QB5iAus-unsplash.jpg" width="200" /></a></td>
+<td><a href="./frank-samol-gslTbLa2FEA-unsplash.jpg"><img src="./frank-samol-gslTbLa2FEA-unsplash.jpg" width="200" /></a></td>
 </tr><tr>
-<td><a href="./dostoyevsky.jpg"><img src="./dostoyevsky.jpg" width="200" /></a></td>
-<td><a href="./hera.jpg"><img src="./hera.jpg" width="200" /></a></td>
-<td><a href="./johny-vino-new-york-harbour.jpg"><img src="./johny-vino-new-york-harbour.jpg" width="200" /></a></td>
-<td><a href="./jon-flobrant-rB7-LCa_diU-unsplash.jpg"><img src="./jon-flobrant-rB7-LCa_diU-unsplash.jpg" width="200" /></a></td>
+<td><a href="./guillermo-ferla-Oze6U2m1oYU-unsplash.jpg"><img src="./guillermo-ferla-Oze6U2m1oYU-unsplash.jpg" width="200" /></a></td>
+<td><a href="./jeremy-bishop-A0wvBW-Hjbs-unsplash.jpg"><img src="./jeremy-bishop-A0wvBW-Hjbs-unsplash.jpg" width="200" /></a></td>
+<td><a href="./ricardo-braham-turtles-in-playa-del-carmen-mexico.jpg"><img src="./ricardo-braham-turtles-in-playa-del-carmen-mexico.jpg" width="200" /></a></td>
+<td><a href="./richard-jacobs-8oenpCXktqQ-unsplash.jpg"><img src="./richard-jacobs-8oenpCXktqQ-unsplash.jpg" width="200" /></a></td>
 </tr><tr>
-<td><a href="./jonathan-gallegos-_vA2q0-NroU-unsplash.jpg"><img src="./jonathan-gallegos-_vA2q0-NroU-unsplash.jpg" width="200" /></a></td>
-<td><a href="./massimo-virgilio-xi4H7Z9MDfA-unsplash.jpg"><img src="./massimo-virgilio-xi4H7Z9MDfA-unsplash.jpg" width="200" /></a></td>
-<td><a href="./noaa-AQx2VH2731k-unsplash.jpg"><img src="./noaa-AQx2VH2731k-unsplash.jpg" width="200" /></a></td>
-<td><a href="./orva-studio-YC8qqp50BdA-unsplash.jpg"><img src="./orva-studio-YC8qqp50BdA-unsplash.jpg" width="200" /></a></td>
-</tr><tr>
-<td><a href="./patrick-desloge-tgqdM6VQy2E-unsplash.jpg"><img src="./patrick-desloge-tgqdM6VQy2E-unsplash.jpg" width="200" /></a></td>
-<td><a href="./saturn-i-think.jpg"><img src="./saturn-i-think.jpg" width="200" /></a></td>
-<td><a href="./sean-105m46GatAg-unsplash.jpg"><img src="./sean-105m46GatAg-unsplash.jpg" width="200" /></a></td>
-<td><a href="./torsten-dederichs-WRrGflm_Umo-unsplash.jpg"><img src="./torsten-dederichs-WRrGflm_Umo-unsplash.jpg" width="200" /></a></td>
+<td><a href="./shifaaz-shamoon-58GWNC-hq_k-unsplash.jpg"><img src="./shifaaz-shamoon-58GWNC-hq_k-unsplash.jpg" width="200" /></a></td>
+<td><a href="./spacex--p-KCm6xB9I-unsplash.jpg"><img src="./spacex--p-KCm6xB9I-unsplash.jpg" width="200" /></a></td>
+<td><a href="./tim-stief-YFFGkE3y4F8-unsplash.jpg"><img src="./tim-stief-YFFGkE3y4F8-unsplash.jpg" width="200" /></a></td>
+<td><a href="./windows-xp-bliss-4k-lu.jpg"><img src="./windows-xp-bliss-4k-lu.jpg" width="200" /></a></td>
 </tr><tr>
 </tr></table>
